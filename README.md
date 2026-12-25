@@ -66,7 +66,7 @@ See the `screenshots` folder for circuit connections, Serial Monitor output, Thi
 
 ## Simulation
 
-Wokwi Project: [Paste your Wokwi project link here]
+Wokwi Project: https://wokwi.com/projects/484215406293626881
 
 ## Conclusion
 
