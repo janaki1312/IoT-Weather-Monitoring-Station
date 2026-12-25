@@ -9,7 +9,7 @@
 const char* ssid = "Wokwi-GUEST";
 const char* password = "";
 
-String apiKey = "OO16NRM67VH5B1IW";
+String apiKey = "YOUR_THINGSPEAK_WRITE_API_KEY";
 
 DHT dht(DHTPIN, DHTTYPE);
 
